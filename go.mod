@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/typelate/dom v0.10.0
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 	golang.org/x/tools v0.53.0
 	rsc.io/script v0.0.2
 )
